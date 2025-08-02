@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scroll-Based Video Playback</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Hero section with video -->
+    <div class="video-container">
+      <video id="scroll-video" muted preload="auto">
+        <source src="video.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+      <div class="video-overlay">
+        <h1>Scroll to Play Video</h1>
+        <p>Experience the magic of scroll-controlled video playback</p>
+      </div>
+    </div>
+
+    <!-- Spacer div to create scroll height -->
+    <div class="scroll-spacer"></div>
+
+    <!-- Content section -->
+    <div class="content-section">
+      <div class="content">
+        <h2>Welcome to Scroll Video Experience</h2>
+        <p>
+          This is an example of scroll-based video playback, similar to Apple's
+          website effects. The video above plays as you scroll down the page,
+          creating an immersive and interactive experience.
+        </p>
+
+        <div class="feature-grid">
+          <div class="feature">
+            <h3>Smooth Playback</h3>
+            <p>
+              Video frames are perfectly synced to your scroll position for a
+              seamless experience.
+            </p>
+          </div>
+          <div class="feature">
+            <h3>Responsive Design</h3>
+            <p>Works beautifully on all devices and screen sizes.</p>
+          </div>
+          <div class="feature">
+            <h3>Performance Optimized</h3>
+            <p>
+              Efficient JavaScript ensures smooth scrolling without performance
+              issues.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
